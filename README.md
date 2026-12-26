@@ -51,4 +51,4 @@ Install the mod on your client. It also works on servers that do not have the tr
 [Черновик перед отправкой](gallery/02-outgoing-draft.png) · [Подключение](gallery/03-connection-settings.png) · [Входящий перевод](gallery/04-incoming-settings.png) · [Исходящий перевод](gallery/05-outgoing-settings.png)
 
 
-[Telegram BERN](https://t.me/bern_000)
+[Telegram BERN](https://t.me/bern_000) · [Boosty](https://boosty.to/bernkas) · [Patreon](https://www.patreon.com/c/bernkas/)
